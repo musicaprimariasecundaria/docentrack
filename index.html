@@ -33,7 +33,7 @@
 // Configuración pública para los equipos nuevos. Sustituye una sola vez la clave
 // publishable en el HTML publicado en GitHub. NO utilices una clave secret/service_role.
 const PUBLIC_SUPABASE_URL='https://bueyyjblolhbrogvvlvy.supabase.co';
-const PUBLIC_SUPABASE_KEY=sb_publishable_z6d3jrS9Xl6ow1_6SMscPg_ZnDOHZY4';
+const PUBLIC_SUPABASE_KEY='sb_publishable_z6d3jrS9Xl6ow1_6SMscPg_ZnDOHZY4';
 const AULA_MODE=new URLSearchParams(location.search).get('aula')==='1';
 // En un aula compartida todo queda en almacenamiento de pestaña, no persistente.
 const dataStore=AULA_MODE?sessionStorage:localStorage;
