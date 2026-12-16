@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#16213e"><title>DocenTrack v0.7.2 · Seguimiento docente</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#16213e"><title>DocenTrack v0.8 · Seguimiento docente</title>
 <style>
 :root{--bg:#f4f6fb;--paper:#fff;--ink:#17243c;--muted:#758198;--line:#e6eaf2;--blue:#4868e8;--shadow:0 10px 32px rgba(27,42,73,.055)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,Arial}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}.shell{display:grid;grid-template-columns:235px minmax(0,1fr);min-height:100vh}.sidebar{background:#15213b;color:#e8eefc;padding:25px 15px;position:sticky;top:0;height:100vh}.brand{font-size:23px;font-weight:800;letter-spacing:-.7px;padding:4px 12px 26px}.brand small{display:block;color:#9eacd2;font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:600}.nav{border:0;background:transparent;color:#aab8d7;display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:13px 15px;margin-bottom:5px;border-radius:11px}.nav.active,.nav:hover{background:#28385c;color:white}.nav span{font-size:19px}.sidebarFoot{position:absolute;bottom:25px;left:25px;right:25px;color:#a4b0d1;font-size:11px;line-height:1.6}.content{padding:30px 36px;max-width:1600px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:22px}.eyebrow{font-size:12px;font-weight:800;color:#7181a4;letter-spacing:1.5px;text-transform:uppercase}h1{font-size:27px;letter-spacing:-.6px;line-height:1.2;margin:5px 0 6px}h2{font-size:18px;margin:0}p{margin:7px 0}small,.muted{color:var(--muted)}.chip{background:#e8edff;color:#425bcc;padding:7px 11px;border-radius:30px;font-weight:700;font-size:12px}.btn{border:none;background:var(--blue);color:white;padding:10px 15px;border-radius:10px;font-weight:700}.btn.secondary{background:#eaf0ff;color:#3955a3}.btn.quiet{background:#f3f5fa;color:#445372}.btn.warn{background:#fff1e5;color:#aa641e}.btn.mini{padding:7px 10px;font-size:12px}.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.subjectGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin:20px 0 26px}.subjectCard{border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:16px;background:var(--paper);min-height:142px;box-shadow:var(--shadow);text-align:left;color:var(--ink)}.subjectCard:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(20,36,70,.09)}.subTop{display:flex;align-items:center;justify-content:space-between;color:var(--accent);font-weight:700;font-size:11px}.subName{font-weight:800;font-size:14px;line-height:1.25;margin:15px 0}.counter{color:var(--muted);font-size:12px}.layout2{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr);gap:18px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:21px;box-shadow:var(--shadow)}.panelHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}.weekGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}.day{min-height:210px;border:1px solid var(--line);border-radius:11px;padding:8px;background:#fcfdff}.day.today{background:#f0f3ff;border-color:#bac8ff}.dayHead{font-size:11px;color:#7e8ba0;font-weight:700;display:flex;justify-content:space-between;margin-bottom:9px}.dayNum{font-size:15px;color:#263858}.event{width:100%;text-align:left;display:block;padding:9px 7px;border-radius:8px;border:0;border-left:3px solid var(--accent);background:var(--soft);margin-bottom:7px;color:#2d3f55}.event strong{display:block;font-size:11px;line-height:1.3}.event small{display:block;font-size:10px;margin-top:3px;color:#5a6576}.event.complete{opacity:.77}.event .flag{display:inline-block;font-size:9px;color:#80520b}.empty{color:#a7afc0;font-size:11px;text-align:center;padding-top:36px}.notice{border-left:3px solid #d5a246;background:#fff9ec;padding:12px;margin:10px 0;border-radius:7px}.upcoming{border-bottom:1px solid var(--line);padding:11px 0;cursor:pointer}.upcoming:last-child{border:0}.upcoming strong{font-size:13px}.upcoming .row{display:flex;justify-content:space-between;gap:7px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:#718096;margin:15px 0}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.list{display:grid;gap:11px}.item{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow)}.itemHead{display:flex;align-items:center;justify-content:space-between;gap:10px}.subjectRows{display:grid;gap:13px}.subjectRow{background:white;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:17px 19px;display:flex;justify-content:space-between;align-items:center;gap:12px}.tag{display:inline-block;border-radius:6px;padding:3px 8px;background:#eef2f8;color:#5b6981;font-size:11px;font-weight:700}.tag.done{background:#e1f7e9;color:#287b4b}.tag.partial{background:#fff1da;color:#9e6d15}.tag.open{background:#eaf0ff;color:#4668b3}.noteArea{width:100%;border:1px solid #dce2ed;border-radius:10px;padding:12px;min-height:100px;resize:vertical}.field{width:100%;border:1px solid #dce2ed;border-radius:9px;padding:10px;background:white;color:#243248}.fieldLabel{display:block;color:#64738a;font-size:12px;margin:12px 0 6px;font-weight:700}.modalOverlay{position:fixed;inset:0;background:rgba(14,24,44,.59);display:flex;align-items:center;justify-content:center;padding:15px;z-index:20}.modal{width:min(980px,100%);max-height:92vh;overflow:auto;background:white;border-radius:18px;padding:24px;box-shadow:0 25px 70px #11213d44}.modalTop{display:flex;justify-content:space-between;align-items:start;gap:10px}.close{background:#edf1f8;border:0;border-radius:9px;width:35px;height:35px;font-size:18px}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.doneText{text-decoration:line-through;color:#718096}.checkTask{display:flex;align-items:flex-start;gap:10px;cursor:pointer}.checkTask input{width:19px;height:19px;accent-color:#21a46b;flex-shrink:0;margin-top:2px}.deleteTask{border:1px solid #f1d5d8;background:#fff5f5;color:#aa4153;border-radius:8px;padding:5px 9px;font-size:12px}.deleteTask:hover{background:#ffe5e9}.taskLine{display:grid;grid-template-columns:minmax(0,1fr) 155px;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.taskLine:last-child{border:0}.taskTitle{font-weight:700}.taskMeta{font-size:11px;color:var(--muted)}.progressSelect{width:100%;border-radius:8px;border:1px solid #dce1ea;padding:9px;background:#fbfcff}.flex{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.twoColumns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.subtle{background:#f7f9fd;border:1px solid #edf0f7;border-radius:12px;padding:15px}.summaryBox{background:#edf3ff;border-radius:12px;padding:13px;margin:14px 0}.calControls{display:flex;gap:8px;align-items:center}.select{background:white;border:1px solid var(--line);padding:9px;border-radius:9px}.smallPrint{color:#78859a;font-size:11px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.filter{padding:8px 11px;border:1px solid var(--line);border-radius:20px;background:white;color:#5c6e8c}.filter.active{background:#e9efff;color:#3b55a7;border-color:#acbdfa}.toast{position:fixed;right:22px;bottom:18px;background:#203253;color:white;border-radius:10px;padding:13px 17px;box-shadow:var(--shadow);z-index:30}.howto li{margin:9px 0}.footerNote{margin-top:20px;color:#7f8ba1;font-size:12px}
 @media(max-width:1150px){.subjectGrid{grid-template-columns:repeat(3,1fr)}.weekGrid{grid-template-columns:repeat(4,1fr)}.layout2{grid-template-columns:1fr}.day{min-height:130px}}@media(max-width:730px){.shell{grid-template-columns:1fr}.sidebar{height:auto;position:relative;padding:13px 14px}.brand{padding:4px 6px 12px;font-size:20px}.brand small{display:none}.navLinks{display:flex;overflow:auto}.nav{flex:0 0 auto;width:auto;padding:8px 12px;font-size:12px}.nav span{font-size:13px}.sidebarFoot{display:none}.content{padding:20px 12px}.top{align-items:flex-start}.top .chip{display:none}.subjectGrid{grid-template-columns:repeat(2,1fr);gap:9px}.subjectCard{padding:12px;min-height:135px}.weekGrid{grid-template-columns:repeat(2,1fr)}.day{min-height:115px}.formGrid,.twoColumns{grid-template-columns:1fr}.subjectRow{align-items:flex-start;flex-direction:column}.modal{padding:16px}.taskLine{grid-template-columns:1fr}.panel{padding:15px}}
@@ -23,11 +23,20 @@
 .monthGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-left:1px solid #e6eaf2;border-top:1px solid #e6eaf2;overflow:hidden;border-radius:10px}.monthDayName{background:#edf1fa;text-align:center;padding:10px 0;font-weight:800;font-size:11px;color:#53637f;border-right:1px solid #dfe5f0}.monthDay{min-height:135px;padding:5px;border-right:1px solid #e6eaf2;border-bottom:1px solid #e6eaf2;min-width:0}.monthDay.otherMonth{background:#f8f9fc;opacity:.65}.monthDate{border:0;background:transparent;color:#30415f;border-radius:7px;min-width:28px;padding:3px 6px;font-weight:800;text-align:left}.monthDate:hover{background:#e4eaff}.monthEvents{display:flex;flex-direction:column;gap:4px;margin-top:4px}.monthEvent{border:0;border-left:3px solid var(--accent);border-radius:5px;background:var(--soft);padding:5px 4px;display:flex;align-items:center;gap:4px;width:100%;text-align:left;color:#25344b;min-width:0;font-size:10px}.monthEvent:hover{filter:brightness(.97)}.monthClock{font-weight:800;white-space:nowrap}.monthEventName{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;min-width:0;flex:1}.monthFlag{font-weight:900}.monthEvent.finished .monthFlag{color:#218853}.monthEvent.unfinished .monthFlag{color:#b17b18}.monthEvent.scheduled .monthFlag{color:#6e7c96}
 @media(max-width:860px){.monthDay{min-height:105px}.monthEvent{font-size:10px}.monthClock{display:none}.calendarToolbar{align-items:flex-start}}
 @media(max-width:600px){.monthGrid{grid-template-columns:repeat(7,minmax(0,1fr))}.monthDay{min-height:75px;padding:2px}.monthDate{font-size:11px;min-width:0;padding:2px}.monthDayName{font-size:9px;padding:6px 0}.monthEvent{padding:3px 1px;justify-content:center}.monthEventName,.monthClock{display:none}.monthFlag{font-size:13px}.monthTop{align-items:center}.calendarToolbar .toolbar{width:100%}.calendarToolbar .filters{width:100%}}
+
+.aulaBanner{border-left:4px solid #21a46b;margin-bottom:16px}.quickTask{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:12px;border:1px solid var(--line);border-radius:11px;background:#fcfdff}.quickTask .progressSelect{max-width:165px}.quickTask .checkTask{flex:1}@media(max-width:730px){.quickTask{flex-direction:column;align-items:stretch}.quickTask .progressSelect{max-width:none}}
 </style></head>
-<body><div class="shell"><aside class="sidebar"><div class="brand">◈ DocenTrack<small>Gestión docente · 2026/27</small></div><div class="navLinks" id="nav"></div><div class="sidebarFoot">PROTOTIPO v0.7.2<br>Sincronización opcional con Supabase. Exporta copias de seguridad periódicamente.</div></aside><main class="content" id="main"></main></div><div id="overlay"></div><div id="toastHolder"></div>
+<body><div class="shell"><aside class="sidebar"><div class="brand">◈ DocenTrack<small>Gestión docente · 2026/27</small></div><div class="navLinks" id="nav"></div><div class="sidebarFoot">PROTOTIPO v0.8<br>Acceso habitual y registro rápido. En aulas compartidas, cierre siempre la sesión.</div></aside><main class="content" id="main"></main></div><div id="overlay"></div><div id="toastHolder"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 'use strict';
+// Configuración pública para los equipos nuevos. Sustituye una sola vez la clave
+// publishable en el HTML publicado en GitHub. NO utilices una clave secret/service_role.
+const PUBLIC_SUPABASE_URL='https://bueyyjblolhbrogvvlvy.supabase.co';
+const PUBLIC_SUPABASE_KEY='PEGA_AQUI_TU_CLAVE_SB_PUBLISHABLE';
+const AULA_MODE=new URLSearchParams(location.search).get('aula')==='1';
+// En un aula compartida todo queda en almacenamiento de pestaña, no persistente.
+const dataStore=AULA_MODE?sessionStorage:localStorage;
 const KEY='docentrack_v1_2026_27';
 const subjects=[
 {id:'tic',short:'Música y TIC',name:'Música y TIC',origin:'Mención de Música',color:'#5667e8',soft:'#eff0ff',room:'EIDER',split:true},
@@ -52,10 +61,10 @@ innov.forEach(x=>events.push(mk('innov',x,'16:00','20:00','all',false)));
 // Horario de docencia propia de la asignatura compartida, no de los otros profesores.
 [['2027-02-04','16:00','18:00'],['2027-02-11','16:00','18:00'],['2027-02-18','16:00','17:30'],['2027-02-23','16:00','18:00'],['2027-03-04','16:00','18:00'],['2027-03-11','18:00','20:00']].forEach(([d,a,b])=>events.push(mk('fund',d,a,b,'all',false)));
 return {version:3,events,plans:{},resources:{},created:new Date().toISOString()}}
-function load(){try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.events))return x}catch(e){}return initial()};
-const syncHadLocalDataAtStart=localStorage.getItem(KEY)!==null;
-let db=load(); if(!db.version){db.version=2;const known=db.events.some(e=>e.sub==='fund'); if(!known){const foundation=[['2027-02-04','16:00','18:00'],['2027-02-11','16:00','18:00'],['2027-02-18','16:00','17:30'],['2027-02-23','16:00','18:00'],['2027-03-04','16:00','18:00'],['2027-03-11','18:00','20:00']];foundation.forEach(([d,a,b])=>db.events.push(mk('fund',d,a,b,'all')))}for(const e of db.events){if(e.sub==='crea'||e.sub==='innov'){e.provisional=false;if(e.sub==='crea'&&e.date==='2027-03-09')e.timeStart='18:00';}}localStorage.setItem(KEY,JSON.stringify(db))} let page='inicio',focusDate='2027-01-20',activeSubject='tic',activeEvent=null,activeFilter='all',calendarMode='week';
-const save=()=>{localStorage.setItem(KEY,JSON.stringify(db));syncMarkDirty();};
+function load(){try{const x=JSON.parse(dataStore.getItem(KEY));if(x&&Array.isArray(x.events))return x}catch(e){}return initial()};
+const syncHadLocalDataAtStart=dataStore.getItem(KEY)!==null;
+let db=load(); if(!db.version){db.version=2;const known=db.events.some(e=>e.sub==='fund'); if(!known){const foundation=[['2027-02-04','16:00','18:00'],['2027-02-11','16:00','18:00'],['2027-02-18','16:00','17:30'],['2027-02-23','16:00','18:00'],['2027-03-04','16:00','18:00'],['2027-03-11','18:00','20:00']];foundation.forEach(([d,a,b])=>db.events.push(mk('fund',d,a,b,'all')))}for(const e of db.events){if(e.sub==='crea'||e.sub==='innov'){e.provisional=false;if(e.sub==='crea'&&e.date==='2027-03-09')e.timeStart='18:00';}}dataStore.setItem(KEY,JSON.stringify(db))} let page='inicio',focusDate='2027-01-20',activeSubject='tic',activeEvent=null,activeFilter='all',calendarMode='week';
+const save=()=>{if(AULA_MODE&&!syncEnabled){notify('En el equipo compartido debes iniciar sesión y cargar la nube antes de editar.');return}dataStore.setItem(KEY,JSON.stringify(db));syncMarkDirty();};
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function planKey(e){return e.sub+'|'+e.date+'|'+(e.scope==='AB'?'AB':(byId(e.sub).split?'split':'all'))}
 function getPlan(e){return db.plans[planKey(e)]||[]}
@@ -71,7 +80,8 @@ function globalPending(){let result=[];for(let s of subjects){let scopes=s.split
 function pickSub(id){activeSubject=id;page='asignaturas';render()}
 function navTo(p){page=p;render()}
 function notify(msg){document.getElementById('toastHolder').innerHTML=`<div class="toast">${esc(msg)}</div>`;setTimeout(()=>document.getElementById('toastHolder').innerHTML='',2700)}
-const navs=[['inicio','⌂','Inicio'],['asignaturas','▦','Mis asignaturas'],['calendario','▤','Calendario'],['pendientes','◷','Pendientes'],['recursos','⌁','Recursos'],['ajustes','⚙','Ajustes']];
+let aulaSelected=null;let aulaDate='';let aulaSubject='all';
+const navs=[['inicio','⌂','Inicio'],['asignaturas','▦','Mis asignaturas'],['calendario','▤','Calendario'],['pendientes','◷','Pendientes'],['recursos','⌁','Recursos'],['aula','✓','Registro rápido'],['ajustes','⚙','Ajustes']];
 function header(title,desc){return `<div class="top"><div><div class="eyebrow">Docencia universitaria · segundo cuatrimestre</div><h1>${title}</h1><p class="muted">${desc}</p></div><span class="chip">5 asignaturas · 2027</span></div>`}
 function sessionCount(id){return db.events.filter(x=>x.sub===id).length}
 function subjectCards(){return `<div class="subjectGrid">${subjects.map(s=>`<button class="subjectCard" style="--accent:${s.color}" onclick="pickSub('${s.id}')"><div class="subTop"><span>${s.origin.includes('Mención')?'MENCIÓN':'MÁSTER'}</span><span>↗</span></div><div class="subName">${s.name}</div><div class="counter">${sessionCount(s.id)} franjas</div></button>`).join('')}</div>`}
@@ -119,13 +129,13 @@ function continuityCard(s,sc){
 }
 function subjectContinuity(s){return `<div class="continuityHeader"><h2>¿Por dónde voy?</h2><span class="tag">Seguimiento por grupo</span></div><div class="contextTip">Los registros de A y B son independientes; la planificación es común. Las actividades sin completar pasan a la siguiente sesión del mismo grupo al cerrar la clase.</div><div class="continuityGrid">${(s.split?['A','AB','B']:['all']).map(sc=>continuityCard(s,sc)).join('')}</div>`}
 function upcomingPanel(){let evs=allEvents().filter(e=>!e.closed).slice(0,6),p=globalPending();return `<div class="panel"><div class="panelHead"><h2>Continuidad docente</h2><span class="tag">¿Por dónde voy?</span></div>${p.length?`<div class="notice"><strong>${p.length} actividades pendientes</strong><br><span class="smallPrint">Consulta los detalles desde «Mis asignaturas».</span></div>`:'<div class="summaryBox">Cuando cierres una sesión, verás aquí su estado y las tareas pendientes.</div>'}<h2 style="font-size:15px;margin-top:20px">Próximas sesiones sin cerrar</h2>${evs.length?evs.map(e=>{let s=byId(e.sub);return `<div class="upcoming" onclick="openEvent('${e.id}')"><div class="row"><strong>${esc(s.short)}</strong><span class="tag">${e.scope==='all'?'Único':e.scope}</span></div><small>${fmt(e.date,{weekday:'long',day:'numeric',month:'short'})} · ${e.timeStart}–${e.timeEnd}</small></div>`}).join(''):'<p class="muted">Todas las sesiones están cerradas.</p>'}</div>`}
-function dashboard(){return header('Tu docencia, de un vistazo','Planifica, registra lo realizado y retoma cada asignatura donde la dejaste.')+subjectCards()+`<div class="layout2">${calendar(true)}${upcomingPanel()}</div>`}
+function dashboard(){return header('Tu docencia, de un vistazo','Planifica, registra lo realizado y retoma cada asignatura donde la dejaste.')+`<div class="toolbar" style="margin-bottom:10px"><button class="btn" onclick="navTo('aula')">✓ Registro rápido de clase</button><a class="btn secondary" style="text-decoration:none" href="?aula=1" target="_blank" rel="noopener">Abrir modo aula (equipo compartido) ↗</a></div>`+subjectCards()+`<div class="layout2">${calendar(true)}${upcomingPanel()}</div>`}
 function subjectView(){let s=byId(activeSubject),evs=allEvents().filter(e=>e.sub===s.id);return header('Mis asignaturas','Selecciona una materia y consulta su continuidad docente.')+`<div class="filters">${subjects.map(x=>`<button class="filter ${x.id===s.id?'active':''}" onclick="pickSub('${x.id}')">${esc(x.short)}</button>`).join('')}</div><div class="panel" style="border-top:4px solid ${s.color}"><div class="panelHead"><div><div class="eyebrow">${s.origin}</div><h2 style="font-size:22px">${s.name}</h2></div><span class="tag">${evs.length} franjas</span></div>${subjectContinuity(s)}<h2 style="font-size:16px;margin:18px 0 10px">Sesiones y franjas</h2><div class="subjectSessions">${evs.length?evs.slice(0,60).map(e=>`<div class="upcoming" onclick="openEvent('${e.id}')"><div class="row"><strong>${fmt(e.date,{weekday:'short',day:'numeric',month:'short'})} · ${e.timeStart}–${e.timeEnd}</strong><span class="tag ${e.closed?'done':'open'}">${e.closed?'Registrada':'Programada'}</span></div><small>${groupLabel(e.scope)}${e.provisional?' · horario provisional':''}</small></div>`).join(''):'<p class="muted">No hay sesiones en el calendario.</p>'}</div><button class="btn secondary" style="margin-top:13px" onclick="newSession('${s.id}')">+ Añadir sesión</button></div>`}
 function calendarView(){return header('Calendario docente','Consulta las cinco asignaturas, incluidos los desdobles A/B.')+`<div class="calendarToolbar"><div class="filters"><button class="filter ${activeFilter==='all'?'active':''}" onclick="setFilter('all')">Todas</button>${subjects.map(s=>`<button class="filter ${activeFilter===s.id?'active':''}" onclick="setFilter('${s.id}')">${esc(s.short)}</button>`).join('')}</div><div class="toolbar"><div class="modeSwitcher" role="group" aria-label="Vista del calendario"><button class="btn mini ${calendarMode==='week'?'selected':''}" onclick="setCalendarMode('week')">Semana</button><button class="btn mini ${calendarMode==='month'?'selected':''}" onclick="setCalendarMode('month')">Mes</button></div><label class="smallPrint" for="jumpDate">Ir a fecha</label><input id="jumpDate" class="select" type="date" value="${focusDate}" onchange="setFocusDate(this.value)"></div></div>`+(calendarMode==='month'?monthCalendar():calendar())+`<div class="toolbar" style="margin-top:15px"><button class="btn secondary" onclick="newSession()">+ Añadir sesión excepcional</button><button class="btn quiet" onclick="setFocusDate('2027-01-20')">Volver al inicio del cuatrimestre</button></div>`}
 function pendingView(){let p=globalPending();return header('Actividades pendientes','Se conservan por asignatura y por subgrupo, sin mezclarse.')+`<div class="panel"><div class="panelHead"><h2>${p.length} actividades pendientes de sesiones cerradas</h2></div>${p.length?`<div class="list">${p.map(x=>`<div class="item"><div class="itemHead"><strong>${esc(x.t.text)}</strong><span class="tag partial">Pendiente</span></div><p><span style="color:${x.s.color};font-weight:700">${esc(x.s.short)}</span> · ${x.sc==='all'?'Grupo único':x.sc==='AB'?'Grupo A+B':'Grupo '+x.sc}</p><small>Origen: ${fmt(x.last.date,{day:'numeric',month:'long'})}. Se recuperará en la siguiente sesión del mismo grupo.</small></div>`).join('')}</div>`:'<p class="muted">Todavía no hay pendientes. Las actividades aparecerán al cerrar sesiones con tareas sin completar.</p>'}</div>`}
 function resourcesView(){return header('Recursos y materiales','Guarda vínculos a los archivos que ya tienes en Google Drive.')+`<div class="panel"><div class="panelHead"><h2>Biblioteca de enlaces</h2><button class="btn" onclick="addResource()">+ Añadir enlace</button></div>${subjects.map(s=>`<h2 style="font-size:15px;border-left:4px solid ${s.color};padding-left:10px;margin:18px 0 10px">${s.name}</h2>${(db.resources[s.id]||[]).length?(db.resources[s.id]||[]).map((r,i)=>`<div class="upcoming"><div class="row"><strong>${esc(r.name)}</strong><div><a class="btn secondary mini" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none">Abrir ↗</a> <button class="btn quiet mini" onclick="removeResource('${s.id}',${i})">Eliminar</button></div></div><small>${esc(r.url)}</small></div>`).join(''):'<p class="muted">Sin enlaces todavía.</p>'}`).join('')}</div>`}
-function settingsView(){return header('Ajustes y copias','Tus datos se guardan localmente; puedes activar la sincronización con Supabase.')+`<div class="panel"><h2>Datos del cuatrimestre</h2><p>Curso 2026-2027 · cinco asignaturas. Puedes exportar todas las anotaciones, tareas y sesiones a un archivo JSON, o importar una copia anterior.</p><div class="toolbar" style="margin-top:17px"><button class="btn" onclick="exportData()">↓ Exportar copia de seguridad</button><button class="btn secondary" onclick="document.getElementById('importFile').click()">↑ Importar copia</button><input id="importFile" type="file" accept="application/json" style="display:none" onchange="importData(event)"></div><div class="notice" style="margin-top:25px">Para comenzar un cuatrimestre limpio, exporta primero la copia de seguridad. La opción de limpiar elimina los datos de este navegador.</div><button class="btn warn" onclick="clearData()">Limpiar datos de este cuatrimestre</button><hr style="border:0;border-top:1px solid var(--line);margin:25px 0"><h2>Estado del prototipo · v0.7.2</h2><p><strong>Funcional:</strong> navegación, calendario semanal y mensual, filtros de asignatura, estados de las franjas, planificación de actividades, registro, traslado automático de pendientes, enlaces y copias de seguridad.</p><p><strong>Opcional:</strong> sincronización entre dispositivos mediante Supabase y correo/contraseña, previa configuración. <strong>Pendiente:</strong> instalación como PWA y prueba real entre dispositivos.</p><p class="smallPrint">Los horarios iniciales proceden de los tres documentos aportados. Para el Máster se utiliza la franja habitual 16:00–20:00, con las excepciones identificadas. Comprueba los posibles cambios institucionales antes de utilizar el calendario definitivo.</p></div>`+syncSettingsPanel()}
-function render(){document.getElementById('nav').innerHTML=navs.map(([id,ic,label])=>`<button class="nav ${page===id?'active':''}" onclick="navTo('${id}')"><span>${ic}</span>${label}</button>`).join('');document.getElementById('main').innerHTML=({inicio:dashboard,asignaturas:subjectView,calendario:calendarView,pendientes:pendingView,recursos:resourcesView,ajustes:settingsView}[page]||dashboard)()}
+function settingsView(){return header('Ajustes y copias','Tus datos se guardan localmente; puedes activar la sincronización con Supabase.')+`<div class="panel"><h2>Datos del cuatrimestre</h2><p>Curso 2026-2027 · cinco asignaturas. Puedes exportar todas las anotaciones, tareas y sesiones a un archivo JSON, o importar una copia anterior.</p><div class="toolbar" style="margin-top:17px"><button class="btn" onclick="exportData()">↓ Exportar copia de seguridad</button><button class="btn secondary" onclick="document.getElementById('importFile').click()">↑ Importar copia</button><input id="importFile" type="file" accept="application/json" style="display:none" onchange="importData(event)"></div><div class="notice" style="margin-top:25px">Para comenzar un cuatrimestre limpio, exporta primero la copia de seguridad. La opción de limpiar elimina los datos de este navegador.</div><button class="btn warn" onclick="clearData()">Limpiar datos de este cuatrimestre</button><hr style="border:0;border-top:1px solid var(--line);margin:25px 0"><h2>Estado del prototipo · v0.8</h2><p><strong>Funcional:</strong> navegación, calendario semanal y mensual, filtros de asignatura, estados de las franjas, planificación de actividades, registro, traslado automático de pendientes, enlaces y copias de seguridad.</p><p><strong>Opcional:</strong> sincronización entre dispositivos mediante Supabase y correo/contraseña, previa configuración. <strong>Pendiente:</strong> instalación como PWA y prueba real entre dispositivos.</p><p class="smallPrint">Los horarios iniciales proceden de los tres documentos aportados. Para el Máster se utiliza la franja habitual 16:00–20:00, con las excepciones identificadas. Comprueba los posibles cambios institucionales antes de utilizar el calendario definitivo.</p></div>`+syncSettingsPanel()}
+function render(){document.getElementById('nav').innerHTML=navs.map(([id,ic,label])=>`<button class="nav ${page===id?'active':''}" onclick="navTo('${id}')"><span>${ic}</span>${label}</button>`).join('');document.getElementById('main').innerHTML=({inicio:dashboard,asignaturas:subjectView,calendario:calendarView,pendientes:pendingView,recursos:resourcesView,aula:aulaView,ajustes:settingsView}[page]||dashboard)()}
 function changeWeek(n){focusDate=nextDay(focusDate,n);render()};function setFilter(s){activeFilter=s;render()}
 function closeModal(){activeEvent=null;document.getElementById('overlay').innerHTML=''}
 function saveNote(id){let e=db.events.find(e=>e.id===id);e.notes=document.getElementById('sessionNotes').value;save();notify('Observaciones guardadas')}
@@ -206,19 +216,27 @@ const SYNC_BASE_KEY='docentrack_sync_base_v072';
 let syncClient=null, syncUser=null, syncRevision=null, syncEnabled=false,
     syncDirty=false, syncBusy=false, syncQueued=false, syncTimer=null, syncLastError='',
     syncStatus='Sin configurar',syncLastSyncedAt=null;
-function syncConfig(){try{return JSON.parse(localStorage.getItem(SYNC_CONFIG_KEY)||'null')}catch{return null}}
-function syncSetStatus(t){syncStatus=t;const n=document.getElementById('syncStatus');if(n)n.textContent=t}
+function syncConfig(){
+ try{
+   const saved=JSON.parse((AULA_MODE?sessionStorage:localStorage).getItem(SYNC_CONFIG_KEY)||'null');
+   if(saved?.url&&saved?.key)return saved;
+   if(PUBLIC_SUPABASE_KEY.startsWith('sb_publishable_')||PUBLIC_SUPABASE_KEY.startsWith('eyJ'))
+     return {url:PUBLIC_SUPABASE_URL,key:PUBLIC_SUPABASE_KEY};
+   return null;
+ }catch{return null}
+}
+function syncSetStatus(t){syncStatus=t;for(const id of ['syncStatus','aulaCloudStatus']){const n=document.getElementById(id);if(n)n.textContent=t}}
 function syncRefresh(){if(page==='ajustes')render();}
 function syncChecksum(value){
  // Huella de control local, no es una credencial ni una firma criptográfica.
  let h=2166136261; for(let i=0;i<value.length;i++){h^=value.charCodeAt(i);h=Math.imul(h,16777619)}
  return (h>>>0).toString(16);
 }
-function syncSetBaseline(){localStorage.setItem(SYNC_BASE_KEY,syncChecksum(JSON.stringify(db)));localStorage.removeItem(SYNC_PENDING_KEY);syncDirty=false;syncLastSyncedAt=new Date().toLocaleString('es-ES')}
-function syncLocalChanged(){return localStorage.getItem(SYNC_PENDING_KEY)==='1'||(localStorage.getItem(SYNC_BASE_KEY)!==null&&localStorage.getItem(SYNC_BASE_KEY)!==syncChecksum(JSON.stringify(db)))}
+function syncSetBaseline(){dataStore.setItem(SYNC_BASE_KEY,syncChecksum(JSON.stringify(db)));dataStore.removeItem(SYNC_PENDING_KEY);syncDirty=false;syncLastSyncedAt=new Date().toLocaleString('es-ES')}
+function syncLocalChanged(){return dataStore.getItem(SYNC_PENDING_KEY)==='1'||(dataStore.getItem(SYNC_BASE_KEY)!==null&&dataStore.getItem(SYNC_BASE_KEY)!==syncChecksum(JSON.stringify(db)))}
 function syncMarkDirty(){
  if(!syncConfig())return;
- syncDirty=true;localStorage.setItem(SYNC_PENDING_KEY,'1');
+ syncDirty=true;dataStore.setItem(SYNC_PENDING_KEY,'1');
  syncSetStatus(syncUser?'Cambios locales pendientes de sincronización…':'Cambios guardados en este dispositivo. Inicia sesión para enviarlos a la nube.');
  clearTimeout(syncTimer);
  if(syncEnabled&&syncUser)syncTimer=setTimeout(syncPush,950);
@@ -238,7 +256,7 @@ async function syncInit(){
  if(!window.supabase?.createClient){syncSetStatus('No se pudo cargar Supabase. Revisa tu conexión a Internet.');return}
  try{
    if(!syncClient){
-     syncClient=window.supabase.createClient(c.url,c.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false},global:{headers:{'X-Client-Info':'docentrack-v072'}}});
+     syncClient=window.supabase.createClient(c.url,c.key,{auth:{persistSession:!AULA_MODE,autoRefreshToken:true,detectSessionInUrl:false},global:{headers:{'X-Client-Info':'docentrack-v072'}}});
      syncClient.auth.onAuthStateChange((event,session)=>{
        // El token puede caducar; conservar siempre las ediciones locales.
        if(event==='SIGNED_OUT'){
@@ -260,7 +278,7 @@ async function syncInit(){
 }
 function syncSettingsPanel(){
  const c=syncConfig();
- return `<div class="panel" style="margin-top:22px;border:1px solid #cdd9fd"><div class="panelHead"><h2>☁ Sincronización entre dispositivos · v0.7.2</h2><span class="tag">Opcional</span></div>
+ return `<div class="panel" style="margin-top:22px;border:1px solid #cdd9fd"><div class="panelHead"><h2>☁ Sincronización entre dispositivos · v0.8</h2><span class="tag">Opcional</span></div>
  <p class="muted">Para compartir los datos entre ordenador, portátil y Android, necesitas crear un proyecto gratuito de Supabase y ejecutar el archivo SQL incluido en el ZIP. <strong>Antes de activar, exporta una copia de seguridad.</strong></p>
  <p class="smallPrint">Usa únicamente la <strong>clave pública publishable (sb_publishable_…) o anon</strong>, nunca claves secret o service_role. El acceso a los datos se limita por usuario mediante políticas RLS.</p>
  <label class="fieldLabel">URL del proyecto Supabase</label><input id="syncUrl" class="field" type="url" autocomplete="off" placeholder="https://xxxxx.supabase.co" value="${esc(c?.url||'')}">
@@ -300,12 +318,12 @@ function syncSaveConfig(){
    syncSetStatus('La clave no tiene formato publishable ni anon. Copia el valor completo, sin el nombre de la clave.');
    notify('Clave pública no reconocida.');keyField.focus();return;
  }
- localStorage.setItem(SYNC_CONFIG_KEY,JSON.stringify({url,key}));
+ (AULA_MODE?sessionStorage:localStorage).setItem(SYNC_CONFIG_KEY,JSON.stringify({url,key}));
  syncUser=null;syncEnabled=false;syncClient=null;syncRevision=null;
  syncSetStatus('Configuración guardada. Comprobando la conexión…');
  syncInit();notify('Conexión pública configurada');
 }
-function syncRemoveConfig(){if(!confirm('¿Olvidar la conexión? Tus datos locales no se eliminarán.'))return;localStorage.removeItem(SYNC_CONFIG_KEY);syncClient=null;syncUser=null;syncEnabled=false;syncRevision=null;syncSetStatus('Conexión eliminada; datos locales conservados.');syncRefresh()}
+function syncRemoveConfig(){if(!confirm('¿Olvidar la conexión? Tus datos locales no se eliminarán.'))return;(AULA_MODE?sessionStorage:localStorage).removeItem(SYNC_CONFIG_KEY);syncClient=null;syncUser=null;syncEnabled=false;syncRevision=null;syncSetStatus('Conexión eliminada; datos locales conservados.');syncRefresh()}
 async function syncLogin(create){
  if(!syncClient){notify('Guarda primero la URL y la clave pública de Supabase.');return}
  let email=document.getElementById('syncEmail').value.trim(),password=document.getElementById('syncPassword').value;
@@ -317,26 +335,29 @@ async function syncLogin(create){
  if(!data.session){syncSetStatus('Cuenta registrada. Revisa tu correo para confirmar el registro y luego inicia sesión.');syncRefresh();return}
  syncUser=data.user;syncEnabled=false;syncRevision=null;
  await syncInspectRemote(false);
+ if(AULA_MODE){page='aula';render()}
  }catch(e){syncSetStatus('Error: '+e.message)}
  syncRefresh();
 }
 async function syncLogout(){
  if(syncDirty){notify('Hay cambios locales sin sincronizar. Exporta una copia antes de salir.');return}
  if(syncClient)await syncClient.auth.signOut();
- syncUser=null;syncRevision=null;syncEnabled=false;syncSetStatus('Sesión cerrada; datos locales conservados.');syncRefresh();
+ syncUser=null;syncRevision=null;syncEnabled=false;
+ if(AULA_MODE){[KEY,SYNC_BASE_KEY,SYNC_PENDING_KEY,SYNC_CONFIG_KEY].forEach(k=>sessionStorage.removeItem(k));db=initial();aulaSelected=null;page='aula';syncSetStatus('Sesión cerrada. Los datos temporales de esta pestaña se han borrado.');render();}
+ else {syncSetStatus('Sesión cerrada; datos locales conservados.');syncRefresh();}
 }
 async function syncInspectRemote(silent=false){
  if(!syncUser)return;
  if(syncBusy)return;
  try{
  const remote=await syncReadRemote();
- if(!remote){syncRevision=0;syncEnabled=false;syncSetStatus('La nube está vacía. Para empezar, pulsa «Sustituir nube por datos locales».');}
+ if(!remote){syncRevision=0;syncEnabled=false;syncSetStatus(AULA_MODE?'La nube está vacía. No crees datos nuevos desde un equipo compartido.':'La nube está vacía. Para empezar, pulsa «Sustituir nube por datos locales».');}
  else if(!syncValidPayload(remote.payload)){syncEnabled=false;syncSetStatus('El registro de la nube no tiene un formato válido. No se ha modificado la copia local.');}
  else if(JSON.stringify(remote.payload)===JSON.stringify(db)){
  syncRevision=remote.revision;syncEnabled=true;syncSetBaseline();syncSetStatus('✓ Sincronizado. Revisión '+remote.revision+'.');
- }else if((!syncHadLocalDataAtStart&&!syncLocalChanged()) || (!syncLocalChanged()&&localStorage.getItem(SYNC_BASE_KEY)===syncChecksum(JSON.stringify(db)))){
+ }else if((!syncHadLocalDataAtStart&&!syncLocalChanged()) || (!syncLocalChanged()&&dataStore.getItem(SYNC_BASE_KEY)===syncChecksum(JSON.stringify(db)))){
  // Solo se descarga automáticamente cuando este navegador no contiene cambios propios.
- db=remote.payload;localStorage.setItem(KEY,JSON.stringify(db));syncRevision=remote.revision;
+ db=remote.payload;dataStore.setItem(KEY,JSON.stringify(db));syncRevision=remote.revision;
  syncEnabled=true;syncSetBaseline();syncSetStatus('✓ Datos recientes recuperados de la nube. Revisión '+remote.revision+'.');
  render();
  }else{
@@ -349,6 +370,7 @@ async function syncInspectRemote(silent=false){
 async function syncUpload(manual=false){
  if(!syncUser||!syncClient){notify('Inicia sesión para sincronizar.');return}
  if(syncBusy)return;
+ if(AULA_MODE && (manual || !syncEnabled)){notify('En modo aula no se permite sobrescribir una nube no sincronizada.');return}
  if(manual && !confirm('Se sustituirá la información de la nube por la de ESTE navegador. Exporta antes una copia JSON. ¿Continuar?'))return;
  syncBusy=true;clearTimeout(syncTimer);
  try{
@@ -360,7 +382,7 @@ async function syncUpload(manual=false){
  if(error)throw error;
  if(typeof data!=='number')throw Error('La base de datos no devolvió una revisión válida');
  syncRevision=data;syncEnabled=true;syncDirty=(JSON.stringify(db)!==snapshot);if(!syncDirty)syncSetBaseline();syncSetStatus(syncDirty?'Cambios posteriores pendientes; preparando otro envío…':'✓ Datos enviados. Revisión '+data+'.');
- }catch(e){syncEnabled=false;syncDirty=true;localStorage.setItem(SYNC_PENDING_KEY,'1');syncSetStatus('No se pudo guardar en la nube: '+e.message+'; tus cambios siguen en este navegador.');}
+ }catch(e){syncEnabled=false;syncDirty=true;dataStore.setItem(SYNC_PENDING_KEY,'1');syncSetStatus('No se pudo guardar en la nube: '+e.message+'; tus cambios siguen en este navegador.');}
  finally{syncBusy=false;if(syncDirty&&syncEnabled){clearTimeout(syncTimer);syncTimer=setTimeout(syncPush,950)}syncRefresh();}
 }
 async function syncPush(){if(!syncEnabled||!syncDirty||syncBusy||!syncUser)return;await syncUpload(false)}
@@ -372,7 +394,7 @@ async function syncDownload(manual=false){
  try{
  const remote=await syncReadRemote();
  if(!remote||!syncValidPayload(remote.payload))throw Error('No hay datos válidos en la nube');
- db=remote.payload;localStorage.setItem(KEY,JSON.stringify(db));syncRevision=remote.revision;
+ db=remote.payload;dataStore.setItem(KEY,JSON.stringify(db));syncRevision=remote.revision;
  syncEnabled=true;syncSetBaseline();syncSetStatus('✓ Datos descargados. Revisión '+remote.revision+'.');
  render();notify('Datos de la nube cargados');
  }catch(e){syncSetStatus('No se pudieron descargar datos: '+e.message)}
@@ -394,14 +416,51 @@ async function syncPoll(){
  try{const r=await syncReadRemote();if(r&&r.revision!==syncRevision){
  if(syncDirty)return;
  // No reemplazar mientras haya un formulario abierto o datos sin subir.
- if(!activeEvent&&!syncLocalChanged()&&localStorage.getItem(SYNC_BASE_KEY)===syncChecksum(JSON.stringify(db))&&syncValidPayload(r.payload)){
-   db=r.payload;localStorage.setItem(KEY,JSON.stringify(db));syncRevision=r.revision;syncSetBaseline();
+ if(!activeEvent&&!syncLocalChanged()&&dataStore.getItem(SYNC_BASE_KEY)===syncChecksum(JSON.stringify(db))&&syncValidPayload(r.payload)){
+   db=r.payload;dataStore.setItem(KEY,JSON.stringify(db));syncRevision=r.revision;syncSetBaseline();
    syncSetStatus('✓ Nuevos cambios recuperados automáticamente. Revisión '+r.revision+'.');render();
  }else{syncEnabled=false;syncSetStatus('Hay cambios en otro dispositivo. Exporta una copia y usa «Usar datos de la nube» desde Ajustes.');syncRefresh();}
  }}catch(e){syncSetStatus('Sin conexión: los datos locales siguen disponibles.');}
 }
+
+// === v0.8: registro rápido — interfaz de trabajo, sin duplicar la planificación ===
+function aulaView(){
+ const title=header('Registro rápido de clase',AULA_MODE?'Acceso ocasional desde un ordenador del aula. Cierra sesión al terminar.':'Marca las actividades impartidas y guarda el diario en pocos pasos.');
+ const box=`<div class="panel aulaBanner"><div class="panelHead"><h2>Modo aula ${AULA_MODE?'· equipo compartido':'· acceso rápido'}</h2><span class="tag">${syncUser?'Usuario conectado':'Acceso protegido'}</span></div>
+ <p class="muted">Las actividades se comparten con tu planificación habitual. Las pendientes se trasladan al cerrar la clase.</p>
+ <div class="toolbar"><span class="tag ${syncEnabled?'done':'partial'}">${syncEnabled?'✓ Nube sincronizada':'Nube sin sincronizar'}</span>${syncUser?'<button class="btn quiet" onclick="syncLogout()">Cerrar sesión y salir</button>':''}</div>
+ <p class="smallPrint" style="margin-top:8px" id="aulaCloudStatus">${esc(syncStatus)}</p></div>`;
+ if(!syncUser||!syncEnabled){
+  return title+box+`<div class="panel"><h2>${!syncConfig()?'Configurar acceso':'Iniciar sesión y recuperar datos'}</h2><p>No se permite registrar clases hasta haber recuperado la copia actual de Supabase. Así evitamos sobrescribir las anotaciones de otro ordenador.</p>
+  ${syncSettingsPanel()}</div>`;
+ }
+ const sorted=allEvents();const today=stamp(new Date());
+ let list=sorted.filter(e=>aulaSubject==='all'||e.sub===aulaSubject);
+ if(aulaDate)list=list.filter(e=>e.date===aulaDate);
+ else{const future=sorted.find(e=>e.date>=today)?.date||sorted.at(-1)?.date;list=list.filter(e=>e.date===future)}
+ if(!aulaSelected||!list.some(e=>e.id===aulaSelected))aulaSelected=list[0]?.id||null;
+ const e=db.events.find(e=>e.id===aulaSelected),s=e&&byId(e.sub),tasks=e?currentTasks(e):[];
+ return title+box+`<div class="panel"><h2>Seleccionar sesión</h2><div class="formGrid">
+ <div><label class="fieldLabel" for="aulaDate">Fecha</label><input id="aulaDate" class="field" type="date" value="${esc(aulaDate)}" onchange="aulaDate=this.value;aulaSelected=null;render()"></div>
+ <div><label class="fieldLabel" for="aulaSubject">Asignatura</label><select class="field" id="aulaSubject" onchange="aulaSubject=this.value;aulaSelected=null;render()"><option value="all">Todas las asignaturas</option>${subjects.map(x=>`<option value="${x.id}" ${aulaSubject===x.id?'selected':''}>${esc(x.short)}</option>`).join('')}</select></div></div>
+ <label class="fieldLabel" for="aulaPick">Franja de clase</label><select class="field" id="aulaPick" onchange="aulaSelected=this.value;render()">${list.map(x=>`<option value="${x.id}" ${aulaSelected===x.id?'selected':''}>${fmt(x.date,{day:'numeric',month:'short'})} · ${x.timeStart}–${x.timeEnd} · ${esc(byId(x.sub).short)} · ${groupLabel(x.scope)}</option>`).join('')||'<option>No hay sesiones para estos filtros</option>'}</select>
+ <div class="toolbar" style="margin-top:12px"><button class="btn quiet mini" onclick="aulaDate='';aulaSelected=null;render()">Ir a próxima fecha</button><button class="btn quiet mini" onclick="navTo('calendario')">Ver calendario completo</button></div></div>`+
+ (!e?`<div class="panel" style="margin-top:16px">No hay ninguna sesión para la fecha seleccionada.</div>`:
+ `<div class="panel" style="margin-top:16px;border-top:4px solid ${s.color}"><div class="eyebrow">${esc(groupLabel(e.scope))}</div><h2>${esc(s.name)}</h2><p class="muted">${fmt(e.date,{weekday:'long',day:'numeric',month:'long'})} · ${e.timeStart}–${e.timeEnd}</p>
+ <div class="summaryBox">${e.closed?'✓ Sesión ya registrada':'Sesión pendiente de finalizar'} · ${tasks.filter(t=>status(e,t.id)==='completada').length} de ${tasks.length} actividades completadas</div>
+ <h2>Actividades</h2><div class="list" style="margin:13px 0">${tasks.map(t=>`<div class="quickTask"><label class="checkTask"><input type="checkbox" ${status(e,t.id)==='completada'?'checked':''} onchange="aulaSetStatus('${e.id}','${t.id}',this.checked?'completada':'pendiente')"><span class="${status(e,t.id)==='completada'?'doneText':''}">${esc(t.text)} ${t.inherited?'<small>· Heredada</small>':''}</span></label><select class="progressSelect" aria-label="Estado de la actividad" onchange="aulaSetStatus('${e.id}','${t.id}',this.value)">${[['pendiente','Pendiente'],['completada','Completada'],['parcial','Parcial'],['descartada','Descartada']].map(([v,n])=>`<option value="${v}" ${status(e,t.id)===v?'selected':''}>${n}</option>`).join('')}</select></div>`).join('')||'<p class="muted">No hay actividades previstas. Puedes anotarlas en la ficha completa.</p>'}</div>
+ <label class="fieldLabel" for="aulaNotes">Observaciones de la clase</label><textarea class="noteArea" id="aulaNotes" oninput="aulaSaveNotes('${e.id}',this.value)" placeholder="Qué se ha trabajado, dificultades y por dónde continuar">${esc(e.notes)}</textarea>
+ <div class="toolbar" style="margin-top:16px">${e.closed?`<button class="btn quiet" onclick="aulaReopen('${e.id}')">Reabrir sesión</button>`:`<button class="btn" onclick="aulaFinish('${e.id}')">✓ Guardar y finalizar sesión</button>`}<button class="btn secondary" onclick="openEvent('${e.id}')">Ficha completa</button><span class="smallPrint" id="aulaSaveHint">Notas con guardado automático</span></div>
+ <p class="smallPrint">Antes de cerrar sesión en un equipo compartido, comprueba el mensaje «Datos enviados».</p></div>`);
+}
+function aulaSetStatus(id,tid,val){if(!syncEnabled){notify('Conecta y sincroniza antes de editar.');return}const e=db.events.find(x=>x.id===id);if(!e)return;e.progress??={};e.progress[tid]=val;if(e.closed)syncNextPending(e);save();render();notify('Estado actualizado')}
+function aulaSaveNotes(id,value){if(!syncEnabled)return;const e=db.events.find(x=>x.id===id);if(!e)return;e.notes=value;save();let label=document.getElementById('aulaSaveHint');if(label)label.textContent='✓ Guardado local; envío a nube en curso'}
+function aulaFinish(id){if(!syncEnabled){notify('Es necesario sincronizar antes de finalizar.');return}const e=db.events.find(x=>x.id===id);if(!e)return;const textarea=document.getElementById('aulaNotes');if(textarea)e.notes=textarea.value;e.closed=true;syncNextPending(e);save();render();notify('Clase registrada. Comprueba el envío a la nube.')}
+function aulaReopen(id){const e=db.events.find(x=>x.id===id);if(!e)return;e.closed=false;const next=nextSessionSameGroup(e);if(next){next.inherited=(next.inherited||[]).filter(t=>t.carriedFrom!==e.id);if(next.closed)syncNextPending(next)}save();render()}
+
 setInterval(syncPoll,45000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncPoll()});
+if(AULA_MODE)page='aula';
 setTimeout(syncInit,100);
 
 render();
